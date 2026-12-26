@@ -1,6 +1,6 @@
 ## Hi, I'm Praneel Thoom
 
-I am a Computer Engineering student at Georgia Tech (class of 2028), concentrating in Distributed Systems and Software Design. I am passionate about  backend engineering, data infrastructure and ML systems.
+I am a Computer Engineering student at Georgia Tech (class of 2028), concentrating in Distributed Systems and Software Design. I am passionate about  backend engineering, data infrastructure, and ML systems.
 
 ### What I'm working on
 
