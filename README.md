@@ -7,13 +7,4 @@ I'm a Computer Engineering student at Georgia Tech (class of 2028, concentrating
 - **GT & Emory BME research:** Utilizing high-performance computing clusters to build, train, and benchmark diffusion models for inverse problem solving in microscopy; targeting high-fidelity image reconstruction from sparsely-sampled scans.
 - **ISyE Directed Research Project (DRP):** day-ahead hourly load forecasting for the PJM Dominion market, comparing a Transformer, XGBoost, and a seasonal baseline on six years of hourly data.
 
-### Selected work
-
-| | |
-| - | - |
-| [polymarket-weather-pipeline](https://github.com/praneel-thoom/polymarket-weather-pipeline) | Do hurricane prediction markets move before NHC forecasts? Event study plus a tested dbt + DuckDB pipeline. |
-| [chess-opening-intel](https://github.com/praneel-thoom/chess-opening-intel) | A dbt star schema over 1M+ Lichess games from 4,563 players, with 8 automated data tests and a dashboard that flags openings whose win rates only look good at tiny sample sizes. |
-| [noesis-billing-architecture](https://github.com/praneel-thoom/noesis-billing-architecture) | How Noesis billing is designed: a signature-verified Stripe webhook pipeline with exactly-once event processing over a dedup table, subscription lifecycle handling across three pricing tiers, and dunning for failed payments.|
-| [FirstWave](https://github.com/vaibhavw30/FirstWave) | Predictive EMS staging: forecast where 911 calls will cluster in the next hour and pre-position idle ambulances. I led the data pipeline and demand model. On 25,200 calls from a held-out year, calls reached within 8 minutes rose from 56.7% to 66.8%. |
-
 [GitHub](https://github.com/praneel-thoom) · [pthoom6@gatech.edu](mailto:pthoom6@gatech.edu)
